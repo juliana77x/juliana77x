@@ -4,9 +4,8 @@
 <!-- BOTONES -->
 <p align="center">
   <a href="https://linkedin.com/in/tu-usuario"><img src="https://img.shields.io/badge/LINKEDIN-1d4ed8?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:tucorreo@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0b1f4d?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:mjsr0506@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0b1f4d?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://tu-portafolio.com"><img src="https://img.shields.io/badge/PORTAFOLIO-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://tu-enlace-al-cv.pdf"><img src="https://img.shields.io/badge/CV-2563eb?style=for-the-badge&logo=readme&logoColor=white"/></a>
 </p>
 
 <!-- PRESENTACIÓN -->
