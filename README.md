@@ -35,3 +35,4 @@
 
 <!-- FOOTER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1d4ed8,100:0b1f4d&height=100&section=footer" width="100%" alt="footer"/>
+
